@@ -1,0 +1,71 @@
+{
+  "catalog_name": "FlexiMart Product Catalog",
+  "last_updated": "2026-01-07",
+  "currency": "INR",
+  "products": [
+    {
+      "product_id": "ELEC001",
+      "category": "Electronics",
+      "name": "Smartphone X Pro",
+      "brand": "TechNova",
+      "price": 24999,
+      "stock": 120,
+      "specifications": {
+        "ram": "8GB",
+        "storage": "128GB",
+        "processor": "Octa Core 2.8GHz",
+        "battery": "5000mAh",
+        "camera": "64MP"
+      },
+      "ratings": 4.5,
+      "availability": true
+    },
+    {
+      "product_id": "CLOT001",
+      "category": "Clothing",
+      "name": "Men Casual Shirt",
+      "brand": "UrbanWear",
+      "price": 1499,
+      "stock": 250,
+      "specifications": {
+        "size": ["S", "M", "L", "XL"],
+        "color": ["Blue", "White", "Black"],
+        "fabric": "Cotton",
+        "fit": "Regular"
+      },
+      "ratings": 4.2,
+      "availability": true
+    },
+    {
+      "product_id": "HOME001",
+      "category": "Home Appliances",
+      "name": "Mixer Grinder",
+      "brand": "HomeEase",
+      "price": 3299,
+      "stock": 80,
+      "specifications": {
+        "power": "750W",
+        "jars": 3,
+        "material": "Stainless Steel",
+        "warranty": "2 Years"
+      },
+      "ratings": 4.4,
+      "availability": true
+    },
+    {
+      "product_id": "BOOK001",
+      "category": "Books",
+      "name": "Introduction to Data Science",
+      "author": "R. Sharma",
+      "price": 699,
+      "stock": 60,
+      "specifications": {
+        "language": "English",
+        "pages": 420,
+        "publisher": "TechBooks India"
+      },
+      "ratings": 4.6,
+      "availability": true
+    }
+  ]
+}

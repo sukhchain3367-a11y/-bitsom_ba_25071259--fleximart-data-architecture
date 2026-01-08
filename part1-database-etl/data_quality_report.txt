@@ -1,0 +1,6 @@
+Customers processed: 26
+Customers loaded: 0
+Products processed: 20
+Products loaded: 20
+Sales processed: 36
+Sales loaded: 35
